@@ -30,12 +30,14 @@ containers10/
 │   │   ├── database.php
 │   │   └── page.php
 │   ├── styles/
+|   |   └──style.css
 │   ├── templates/
+|   |   └──index.tpl
 │   ├── config.php
 │   └── index.php
 ├── sql/
 │   └── schema.sql
-├── compose.yaml
+├── docker-compose.yaml
 ├── Dockerfile
 └── README.md
 ```
