@@ -1,0 +1,26 @@
+<?php
+
+class Page
+{
+    private string $template;
+
+    public function __construct($template)
+    {
+        $this->template = $template;
+    }
+
+    public function Render($data)
+    {
+        $content = file_get_contents($this->template);
+
+        foreach ($data as $key => $value) {
+            $content = str_replace(
+                '{{' . $key . '}}',
+                htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8'),
+                $content
+            );
+        }
+
+        return $content;
+    }
+}
